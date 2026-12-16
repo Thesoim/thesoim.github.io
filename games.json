@@ -1,5 +1,47 @@
 [
   {
+    "title": "Zelda Time to Triumph",
+    "slug": "zelda-time-to-triumph",
+    "images": [
+      "zelda-time-to-triumph1.jpg",
+      "zelda-time-to-triumph2.jpg",
+      "zelda-time-to-triumph3.jpg",
+      "zelda-time-to-triumph4.jpg"
+    ],
+    "videoUrl": "",
+    "buttons": [
+      {
+        "label": "تحميل",
+        "url": "https:\/\/github.com\/Thesoim\/Zelda-Time-to-Triumph---Port-Android-\/releases\/download\/1.0\/Zelda.Time.to.Triumph.apk",
+        "tag": "",
+        "color": "#C62828"
+      }
+    ],
+    "version": "1.0.0",
+    "size": "43MB",
+    "platform": "Android",
+    "categories": [
+      "مغامرات",
+      "أكشن"
+    ],
+    "story": "تدور أحداث Zelda Time to Triumph حول لينك الذي يتعرض لعنة غامضة تحوله تدريجياً إلى كائن قوي ومدمر يعرف باسم Oni-Link وبعد نفيه من هايرول تساعده الأميرة زيلدا في العثور على بوابة تقوده إلى عالم سري في محاولة لإنقاذ نفسه ومواجهة قوى الشر التي تهدد المملكة",
+    "timeToBeat": "لا توجد مدة",
+    "endings": "لا يوجد توثيق",
+    "metaDescription": "تحميل لعبة Zelda Time to Triumph معربة للأندرويد مع دعم اللغة العربية والإنجليزية وتحكم باللمس وتجربة مغامرات كلاسيكية على الهاتف",
+    "keywords": "تعريب Zelda Time to Triumph, Zelda Time to Triumph معربة, تحميل Zelda Time to Triumph, Zelda Time to Triumph Arabic, Zelda Time to Triumph للاندرويد, Zelda Time to Triumph بالعربي",
+    "status": "new",
+    "statusUntil": 1799995725067,
+    "tags": [
+      "مغامرات",
+      "أكشن"
+    ],
+    "customFields": [],
+    "titleColor": "#D32F2F",
+    "metaColor": "#1E8E5A",
+    "createdAt": 1797403725068,
+    "updatedAt": 1797403725068
+  },
+  {
     "title": "Cursed Gem",
     "slug": "cursed-gem",
     "images": [
