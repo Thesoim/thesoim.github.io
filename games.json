@@ -1,5 +1,47 @@
 [
   {
+    "title": "Zelda Return Of The Hylian",
+    "slug": "zelda-return-of-the-hylian",
+    "images": [
+      "zelda-return-of-the-hylian1.jpg",
+      "zelda-return-of-the-hylian2.jpg",
+      "zelda-return-of-the-hylian3.jpg",
+      "zelda-return-of-the-hylian4.png"
+    ],
+    "videoUrl": "",
+    "buttons": [
+      {
+        "label": "تحميل",
+        "url": "https:\/\/github.com\/Thesoim\/me-games-\/releases\/download\/hhhij\/Zelda.Return.Of.The.Hylian.apk",
+        "tag": "",
+        "color": "#C62828"
+      }
+    ],
+    "version": "1.0.0",
+    "size": "76.39M",
+    "platform": "Android",
+    "categories": [
+      "مغامرات",
+      "أكشن"
+    ],
+    "story": "بعد انتصار لينك على غانون في لعبة A Link to the Past تتحقق أمنيته باستخدام الترايفورس مما يؤدي إلى توحيد عالم النور وعالم الظلام وعودة أحفاد الحكماء السبعة للحياة لكن عودة السلام لا تدوم طويلاً بعدما يبعث غانون وأتباعه من جديد ويخططون للانتقام من ها يرول.",
+    "timeToBeat": "حوالي ساعتين و 20 دقيقة",
+    "endings": "نهاية رئيسية واحدة",
+    "metaDescription": "تحميل لعبة Zelda Return of the Hylian معربة للأندرويد وخوض مغامرة لينك الكلاسيكية لإنقاذ مملكة هايرول مع تحكم باللمس وتجربة محسنة للهواتف",
+    "keywords": "تعريب Zelda Return Of The Hylian, Zelda Return Of The Hylian معربة, تحميل Zelda Return Of The Hylian, Zelda Return Of The Hylian Arabic, Zelda Return Of The Hylian للاندرويد, Zelda Return Of The Hylian بالعربي",
+    "status": "new",
+    "statusUntil": 1799996098216,
+    "tags": [
+      "مغامرات",
+      "أكشن"
+    ],
+    "customFields": [],
+    "titleColor": "#D32F2F",
+    "metaColor": "#1E8E5A",
+    "createdAt": 1797404098217,
+    "updatedAt": 1797404098217
+  },
+  {
     "title": "Zelda Time to Triumph",
     "slug": "zelda-time-to-triumph",
     "images": [
