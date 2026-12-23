@@ -1,5 +1,47 @@
 [
   {
+    "title": "Zelda Navi's Quest",
+    "slug": "zelda-navis-quest",
+    "images": [
+      "zelda-navis-quest1.jpg",
+      "zelda-navis-quest2.jpg",
+      "zelda-navis-quest3.png",
+      "zelda-navis-quest4.jpg"
+    ],
+    "videoUrl": "",
+    "buttons": [
+      {
+        "label": "تحميل",
+        "url": "https:\/\/github.com\/Thesoim\/Zelda-Navi-s-Quest\/releases\/download\/1.0.0\/Zelda.Navi.s.Quest.apk",
+        "tag": "",
+        "color": "#C62828"
+      }
+    ],
+    "version": "1.0.0",
+    "size": "25.9MB,",
+    "platform": "Android",
+    "categories": [
+      "مغامرات",
+      "أكشن"
+    ],
+    "story": "تدور أحداث اللعبة بعد نهاية Zelda Time to Triumph حيث يقرر لينك مغادرة مملكة هايرول والذهاب في رحلة بحرية بحثاً عن المغامرة والاسترخاء في جزيرة الجنيات الأسطورية لكن رحلته تنقلب إلى كارثة عندما يتعرض لهجوم وحش بحري ويلقى على شاطئ الجزيرة فاقداً للوعي هناك يلتقي بالجنية نافي",
+    "timeToBeat": "لا توجد مدة",
+    "endings": "لا يوجد توثيق",
+    "metaDescription": "تحميل لعبة Zelda Navi's Quest للاندرويد APK معربة بالكامل مع دعم اللغتين العربية وتحكم باللمس متوافق مع الهواتف وأداء محسن لتجربة مغامرة زيلدا الكلاسيكية.",
+    "keywords": "تعريب Zelda Navi's Quest, Zelda Navi's Quest معربة, تحميل Zelda Navi's Quest, Zelda Navi's Quest Arabic, Zelda Navi's Quest للاندرويد, Zelda Navi's Quest بالعربي",
+    "status": "new",
+    "statusUntil": 1800654125436,
+    "tags": [
+      "أكشن",
+      "مغامرات"
+    ],
+    "customFields": [],
+    "titleColor": "#D32F2F",
+    "metaColor": "#1E8E5A",
+    "createdAt": 1798062125437,
+    "updatedAt": 1798062125437
+  },
+  {
     "title": "Zelda Return Of The Hylian",
     "slug": "zelda-return-of-the-hylian",
     "images": [
