@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thesoim.github.io/w/sitemap.xml
+Sitemap: https://thesoim.github.io/sitemap.xml

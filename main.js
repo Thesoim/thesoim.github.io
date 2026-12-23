@@ -19,7 +19,7 @@ function buildItemListSchema(list, section) {
         "itemListElement": list.map((game, index) => ({
             "@type": "ListItem",
             "position": index + 1,
-            "url": `https://thesoim.github.io/w/${section}/${game.slug}.html`,
+            "url": `https://thesoim.github.io/${section}/${game.slug}.html`,
             "item": {
                 "@type": "SoftwareApplication",
                 "name": game.title,
