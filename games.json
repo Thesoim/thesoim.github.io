@@ -1,47 +1,5 @@
 [
   {
-    "title": "Zelda Oni Link Begins",
-    "slug": "zelda-oni-link-begins",
-    "images": [
-      "zelda-oni-link-begins1.jpg",
-      "zelda-oni-link-begins2.jpg",
-      "zelda-oni-link-begins3.jpg",
-      "zelda-oni-link-begins4.jpg"
-    ],
-    "videoUrl": "",
-    "buttons": [
-      {
-        "label": "تحميل",
-        "url": "https:\/\/github.com\/Thesoim\/Zelda-Oni-Link-Begins\/releases\/download\/1.0.0\/Zelda.Oni.Link.Begins.apk",
-        "tag": "",
-        "color": "#C62828"
-      }
-    ],
-    "version": "1.0.0",
-    "size": "141.2MB",
-    "platform": "Android",
-    "categories": [
-      "أكشن",
-      "مغامرات"
-    ],
-    "story": "تبدأ القصة بعد أحداث لعبة Zelda Return of the Hylian حيث يجد لينك نفسه مصاباً بلعنة غامضة بدأت تحوله تدريجياً إلى مخلوق قوي ومدمر يدعى Oni Link ومع فقدانه السيطرة على قوته وخطورته على مملكة هايرول يتم نفيه بعيداً عن المملكة.",
-    "timeToBeat": "حوالي 4-6 ساعات",
-    "endings": "نهاية رئيسية واحدة",
-    "metaDescription": "تحميل لعبة Zelda Oni Link Begins معربة للاندرويد واستمتع بمغامرة لينك الجديدة في عالم مليء بالأسرار والأبراج المحصنة والأعداء مع دعم اللغة العربية",
-    "keywords": "تعريب Zelda Oni Link Begins, Zelda Oni Link Begins معربة, تحميل Zelda Oni Link Begins, Zelda Oni Link Begins Arabic, Zelda Oni Link Begins للاندرويد, Zelda Oni Link Begins بالعربي",
-    "status": "new",
-    "statusUntil": 1800729718638,
-    "tags": [
-      "مغامرات",
-      "أكشن"
-    ],
-    "customFields": [],
-    "titleColor": "#D32F2F",
-    "metaColor": "#1E8E5A",
-    "createdAt": 1798135344256,
-    "updatedAt": 1798137718639
-  },
-  {
     "title": "Zelda Navi's Quest",
     "slug": "zelda-navis-quest",
     "images": [
