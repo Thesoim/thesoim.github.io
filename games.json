@@ -1,5 +1,47 @@
 [
   {
+    "title": "Zeldo Chapter 2",
+    "slug": "zeldo-chapter-2",
+    "images": [
+      "zeldo-chapter-21.jpg",
+      "zeldo-chapter-22.jpg",
+      "zeldo-chapter-23.jpg",
+      "zeldo-chapter-24.jpg"
+    ],
+    "videoUrl": "",
+    "buttons": [
+      {
+        "label": "تحميل",
+        "url": "https:\/\/github.com\/Thesoim\/Zeldo-Chapter-2\/releases\/download\/1.0.0\/Zeldo.Chapter.2.apk",
+        "tag": "",
+        "color": "#C62828"
+      }
+    ],
+    "version": "1.0.0",
+    "size": "210.88M",
+    "platform": "Android",
+    "categories": [
+      "مغامرات",
+      "أكشن"
+    ],
+    "story": "تبدأ أحداث اللعبة مباشرة بعد الفصل الأول، عندما يعثر لينك على كأس النصر ويلامسه ليجد نفسه منتقلا إلى عالم غريب يدعى High-Rule\nتبدأ مغامرة لينك للوصول إلى برج الذكريات حيث ينتظره زيلدو الذي يسعى للانتقام منه بسبب هزيمته السابقة، لتبدأ رحلة مليئة بالمغامرات والألغاز والمواقف الكوميدية.",
+    "timeToBeat": "حوالي 40 دقيقة",
+    "endings": "غير موثق",
+    "metaDescription": "تحميل لعبة Zeldo Chapter 2 معربة للاندرويد مع دعم اللغات العربية والإنجليزية والروسية وتحكم باللمس ودعم أيدي التحكم وتجربة مغامرات وألغاز ممتعة",
+    "keywords": "تعريب Zeldo Chapter 2, Zeldo Chapter 2 معربة, تحميل Zeldo Chapter 2, Zeldo Chapter 2 Arabic, Zeldo Chapter 2 للاندرويد, Zeldo Chapter 2 بالعربي",
+    "status": "new",
+    "statusUntil": 1800804906495,
+    "tags": [
+      "مغامرات",
+      "أكشن"
+    ],
+    "customFields": [],
+    "titleColor": "#D32F2F",
+    "metaColor": "#1E8E5A",
+    "createdAt": 1798212906496,
+    "updatedAt": 1798212906496
+  },
+  {
     "title": "Zelda Oni Link Begins",
     "slug": "zelda-oni-link-begins",
     "images": [
